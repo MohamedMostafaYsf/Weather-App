@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather App</title>
+    <link rel="stylesheet" href="./main.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-SgOJa3DmI69IUzQ2PVdRZhwQ+dy64/BUtbMJw1MZ8t5HZApcHrRKUc4W0kG879m7"
+      crossorigin="anonymous"
+    />
+  </head>
+  <body class="nav-color">
+    <div class="container">
+      <header class="d-flex flex-wrap justify-content-center py-5 mb-4">
+        <a
+          href="/"
+          class="d-flex align-items-center mb-3 mb-md-0 me-md-auto link-body-emphasis text-decoration-none"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="70"
+            height="70"
+            fill="#09A9DB"
+            class="bi bi-clouds"
+            viewBox="0 0 16 16"
+          >
+            <path
+              d="M16 7.5a2.5 2.5 0 0 1-1.456 2.272 3.5 3.5 0 0 0-.65-.824 1.5 1.5 0 0 0-.789-2.896.5.5 0 0 1-.627-.421 3 3 0 0 0-5.22-1.625 5.6 5.6 0 0 0-1.276.088 4.002 4.002 0 0 1 7.392.91A2.5 2.5 0 0 1 16 7.5"
+            />
+            <path
+              d="M7 5a4.5 4.5 0 0 1 4.473 4h.027a2.5 2.5 0 0 1 0 5H3a3 3 0 0 1-.247-5.99A4.5 4.5 0 0 1 7 5m3.5 4.5a3.5 3.5 0 0 0-6.89-.873.5.5 0 0 1-.51.375A2 2 0 1 0 3 13h8.5a1.5 1.5 0 1 0-.376-2.953.5.5 0 0 1-.624-.492z"
+            />
+          </svg>
+          <span class="fs-4 ms-2 text-white">Weather</span>
+        </a>
+
+        <ul class="nav nav-pills">
+          <li class="nav-item m-2">
+            <a
+              href="#"
+              class="nav-link text-white active-link"
+              aria-current="page"
+              >Home</a
+            >
+          </li>
+          <li class="nav-item m-2">
+            <a href="#" class="nav-link text-white">New</a>
+          </li>
+          <li class="nav-item m-2">
+            <a href="#" class="nav-link text-white">Live Cameras</a>
+          </li>
+          <li class="nav-item m-2">
+            <a href="#" class="nav-link text-white">Photos</a>
+          </li>
+          <li class="nav-item m-2">
+            <a href="#" class="nav-link text-white">Contact</a>
+          </li>
+        </ul>
+      </header>
+      <!-- Body -->
+      <form class="w-100 me-3 position-relative" role="search">
+        <input
+          type="search"
+          class="form-control"
+          placeholder="Search..."
+          aria-label="Search"
+        />
+        <button class="btn search-btn" style="background-color: #09a9db">
+          Find
+        </button>
+      </form>
+      <!-- Card -->
+      <div class="row py-5">
+        <div
+          id="card-item"
+          class="inner py-5 d-flex align-items-center justify-content-center"
+        ></div>
+      </div>
+      <footer>
+        <div
+          class="footer-flex d-flex justify-content-around align-items-center"
+        >
+          <form class="w-100 me-3 position-relative" role="search">
+            <input
+              type="email"
+              class="form-control"
+              placeholder="Email Address"
+              aria-label="Search"
+            />
+            <button class="btn search-btn" style="background-color: #09a9db">
+              Subscrbie
+            </button>
+          </form>
+          <div
+            class="icons-container d-flex justify-content-between align-items-center gap-2 m-3"
+          >
+            <a href="#" class="icon-link-custom">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="35"
+                height="35"
+                fill="currentColor"
+                class="bi bi-twitter"
+                viewBox="0 0 16 16"
+              >
+                <path
+                  d="M5.026 15c6.038 0 9.341-5.003 9.341-9.334q.002-.211-.006-.422A6.7 6.7 0 0 0 16 3.542a6.7 6.7 0 0 1-1.889.518 3.3 3.3 0 0 0 1.447-1.817 6.5 6.5 0 0 1-2.087.793A3.286 3.286 0 0 0 7.875 6.03a9.32 9.32 0 0 1-6.767-3.429 3.29 3.29 0 0 0 1.018 4.382A3.3 3.3 0 0 1 .64 6.575v.045a3.29 3.29 0 0 0 2.632 3.218 3.2 3.2 0 0 1-.865.115 3 3 0 0 1-.614-.057 3.28 3.28 0 0 0 3.067 2.277A6.6 6.6 0 0 1 .78 13.58a6 6 0 0 1-.78-.045A9.34 9.34 0 0 0 5.026 15"
+                />
+              </svg>
+            </a>
+            <a href="#" class="icon-link-custom">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="35"
+                height="35"
+                fill="currentColor"
+                class="bi bi-facebook"
+                viewBox="0 0 16 16"
+              >
+                <path
+                  d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951"
+                />
+              </svg>
+            </a>
+            <a href="#" class="icon-link-custom">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="35"
+                height="35"
+                fill="currentColor"
+                class="bi bi-google"
+                viewBox="0 0 16 16"
+              >
+                <path
+                  d="M15.545 6.558a9.4 9.4 0 0 1 .139 1.626c0 2.434-.87 4.492-2.384 5.885h.002C11.978 15.292 10.158 16 8 16A8 8 0 1 1 8 0a7.7 7.7 0 0 1 5.352 2.082l-2.284 2.284A4.35 4.35 0 0 0 8 3.166c-2.087 0-3.86 1.408-4.492 3.304a4.8 4.8 0 0 0 0 3.063h.003c.635 1.893 2.405 3.301 4.492 3.301 1.078 0 2.004-.276 2.722-.764h-.003a3.7 3.7 0 0 0 1.599-2.431H8v-3.08z"
+                />
+              </svg>
+            </a>
+          </div>
+        </div>
+        <p class="text-white-50 fs-6 my-4">
+          Copyright 2014 Company name. Designed by Themezy. All rights reserved
+        </p>
+      </footer>
+    </div>
+    <script src="./main.js"></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-k6d4wzSIapyDyv1kpU366/PK5hCdSbCRGRCMv+eplOQJWyd1fbcAu9OCUj5zNLiq"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>

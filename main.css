@@ -1,0 +1,43 @@
+:root {
+  --mainColor: #1e202b;
+  --secondColor: #323544;
+}
+.nav-color {
+  background-color: var(--mainColor) !important;
+}
+.nav-link {
+  transition: all 0.5s !important;
+}
+.nav-link:hover {
+  background-color: var(--secondColor);
+}
+.active-link {
+  background-color: var(--secondColor) !important;
+}
+input[class] {
+  background-color: var(--secondColor);
+  border: none;
+  padding: 1.5rem 2.5rem;
+  border-radius: 5rem;
+}
+.search-btn {
+  padding: 1rem 2rem !important;
+  border-radius: 5rem !important;
+  position: absolute;
+  top: 50%;
+  right: 1%;
+  transform: translateY(-50%);
+}
+.card {
+  background-color: var(--secondColor) !important;
+}
+.icon-link-custom {
+  transition: all 0.3s;
+  color: white;
+}
+.icon-link-custom:hover {
+  color: #09a9db;
+}
+.temp {
+  font-size: 4rem;
+}
